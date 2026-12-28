@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5927","@web fixture check","chrome","2026-12-24","passed","2026-12-24","","ClientAppPO.spec.js","",""
