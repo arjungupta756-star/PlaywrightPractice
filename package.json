@@ -13,6 +13,8 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.5",
     "allure-playwright": "^3.16.0",
