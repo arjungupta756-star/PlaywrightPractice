@@ -61,4 +61,5 @@ await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
       await page.locator("#login").click();
 
       await page.waitForLoadState('networkidle');
+      console.log("I am happy");
 })
