@@ -1,7 +1,7 @@
 
 const{test,expect} = require('@playwright/test')
 
-test('First Test',async({browser,page})=>
+test.only('First Test',async({browser,page})=>
 {
 
     //const context = await browser.newContext();

@@ -53,7 +53,7 @@ console.log("final order id is ", finalOrderId);
 }
 
 
-customtest.only("@web fixture check", async({page,InputDetails})=>
+customtest("@web fixture check", async({page,InputDetails})=>
 {
 await page.goto("https://rahulshettyacademy.com/client/#/auth/login");
     await page.locator("#userEmail").fill(InputDetails.username);
