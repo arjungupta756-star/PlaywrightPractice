@@ -1,6 +1,6 @@
 
 import{LoginPage} from '../PageObject_ts/LoginPage'
-import{DashboardPage} from '../PageObject_ts/DashboardPage'
+import{DashboardPage} from '../PageObject_ts/DashBoardPage'
 import{CartPage} from '../PageObject_ts/CartPage'
 import{OrderReview} from '../PageObject_ts/OrderReview'
 import{OrderHistory} from '../PageObject_ts/OrderHistory'
