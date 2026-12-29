@@ -14,18 +14,11 @@ module.exports= defineConfig(
   }),
   {
   use: {
+    headless: true,
     trace: 'on',
     screenshot: 'on',
     video: 'on',
   },
-    /*
-    Enable Playwright Workspaces Reporter:
-    Uncomment the reporter section below to upload test results and reports to Playwright Workspaces.
-
-    Note: The HTML reporter must be included before Playwright Workspaces Reporter.
-    This configuration will replace any existing reporter settings from your base config.
-    If you're already using other reporters, add them to this array.
-    */
      reporter: [
        ["html", { open: "never" }],
        ["@azure/playwright/reporter"],
